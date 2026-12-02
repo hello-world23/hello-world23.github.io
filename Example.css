@@ -1,3 +1,7 @@
 body {
   color: #3287a8;
 }
+div {
+  float: bottom;
+  border: 2
+}
