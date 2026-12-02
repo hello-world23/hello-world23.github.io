@@ -2,6 +2,7 @@ body {
   background-color: #3287a8;
 }
 div {
+  position: absolute;
   bottom: 10px;
-  border: 2;
+  border: 2px solid black;
 }
